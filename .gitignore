@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+*.cookie
+cookies.txt
+.credentials.json
+.DS_Store
+/tmp/
+exports/
+*.log

@@ -1,0 +1,3 @@
+display_name: Neo WeChat Articles
+short_description: Fetch complete WeChat article ranges and classify official albums.
+default_prompt: Use this skill to fetch a complete WeChat Official Account article list for a date range, classify it by official albums, and produce auditable JSON/Markdown outputs without leaking credentials.
